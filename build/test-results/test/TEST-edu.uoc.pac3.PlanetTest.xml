@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="edu.uoc.pac3.PlanetTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2024-11-25T15:54:53" hostname="DESKTOP-8QB71N1" time="0.034">
+  <properties/>
+  <testcase name="Sanity - Fields definition" classname="edu.uoc.pac3.PlanetTest" time="0.016"/>
+  <testcase name="Sanity - Constructors" classname="edu.uoc.pac3.PlanetTest" time="0.001"/>
+  <testcase name="Sanity - Methods definition" classname="edu.uoc.pac3.PlanetTest" time="0.002"/>
+  <testcase name="Planet - Type" classname="edu.uoc.pac3.PlanetTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
